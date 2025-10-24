@@ -1,5 +1,15 @@
 # gsplat
 
+## Overview
+Download [Scannet++](https://drive.google.com/file/d/1sjWOmeZMVSKytzyU0chGfXMMYOWkhCrm/view?usp=drive_link) and unzip it. Follow gsplat instructions for dependencies. 
+
+You can run 
+```bash
+CUDA_VISIBLE_DEVICES=0 python simple_trainer.py default --data_dir /path/to/scannet++ --data_factor 1 --result_dir ./results
+```
+
+More datasets will be added in the future.
+
 [![Core Tests.](https://github.com/nerfstudio-project/gsplat/actions/workflows/core_tests.yml/badge.svg?branch=main)](https://github.com/nerfstudio-project/gsplat/actions/workflows/core_tests.yml)
 [![Docs](https://github.com/nerfstudio-project/gsplat/actions/workflows/doc.yml/badge.svg?branch=main)](https://github.com/nerfstudio-project/gsplat/actions/workflows/doc.yml)
 
